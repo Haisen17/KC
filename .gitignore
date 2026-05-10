@@ -1,0 +1,5 @@
+# Visual Studio
+.vs/
+
+# 编译产物
+*.exe
