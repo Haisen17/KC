@@ -3,3 +3,6 @@
 
 # 编译产物
 *.exe
+
+# Claude Code 配置
+.claude/
